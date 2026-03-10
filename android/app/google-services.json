@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "956758296409",
+    "firebase_url": "https://todoapp-1e44f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "todoapp-1e44f",
+    "storage_bucket": "todoapp-1e44f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956758296409:android:6c283ed2f1f6d0b7da2e48",
+        "android_client_info": {
+          "package_name": "com.example.todo_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "YOUR_CLIENT_ID",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBO5BGFWQDOWtzmGP90ou4dhrq7LRuBtFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "YOUR_CLIENT_ID",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
